@@ -1,0 +1,8 @@
+name: "flex_project"
+output_dir: ../public
+navbar:
+  title: "flex_project"
+output:
+  rmdformats::downcute:
+    highlight: textmate
+    code_folding: hide

@@ -1,0 +1,18 @@
+project:
+  proj_dir: /projects/site/pred/neurogenomics/users/kodermam/flex_project
+  fastq_dir: data/fastqs
+  full_tag: flex_project
+  short_tag: flex
+  your_name: Marusa Koderman
+  affiliation: Department of Molecular Life Sciences, University of Zurich
+  sample_metadata: data/metadata/flex_test_project_metadata.csv
+  tenx_assay_type: flex
+  probe_set: mouse_v1
+  date_stamp: "2026-05-14"
+  arv_instance: arkau
+multiplexing:
+  demux_type: flex
+qc:
+  qc_max_mito: 0.1
+  qc_min_splice: 0.05
+  qc_max_splice: 0.25

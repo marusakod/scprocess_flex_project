@@ -1,0 +1,85 @@
+---
+title: "flex_project"
+author:
+- name: Marusa Koderman
+  affiliation: 
+  - Department of Molecular Life Sciences, University of Zurich
+date: '`r format(as.Date("2026-05-14"), "%B %d, %Y")`'
+output:
+  rmdformats::downcute:
+    highlight: textmate
+    code_folding: hide
+    toc_depth: 3
+    css: custom.css
+---
+
+This page serves as a starting point for exploring the results of `scprocess`. The links below organize all generated reports, with each one detailing a specific step of the analysis (e.g., mapping, ambient RNA removal, QC).
+
+Use this page to navigate through the full set of visualizations and outputs for your project.
+
+## Core steps
+
+- Mapping ([link](flex_mapping.html))
+
+- Ambient RNA removal ([link](flex_ambient.html))
+- Doublet identification and QC ([link](flex_qc.html))
+- Highly variable genes ([link](flex_hvgs.html))
+
+- Integration ([link](flex_integration.html))
+- Marker genes ([link](flex_marker_genes_0.2.html))
+
+
+
+
+
+
+
+
+## Config files
+
+
+<details closed>
+<summary>▸ *config-flex_project.yaml* (click to expand)</summary>
+
+```yaml
+project:
+  proj_dir: /projects/site/pred/neurogenomics/users/kodermam/flex_project
+  fastq_dir: data/fastqs
+  full_tag: flex_project
+  short_tag: flex
+  your_name: Marusa Koderman
+  affiliation: Department of Molecular Life Sciences, University of Zurich
+  sample_metadata: data/metadata/flex_test_project_metadata.csv
+  tenx_assay_type: flex
+  probe_set: mouse_v1
+  date_stamp: "2026-05-14"
+  arv_instance: arkau
+multiplexing:
+  demux_type: flex
+qc:
+  qc_max_mito: 0.1
+  qc_min_splice: 0.05
+  qc_max_splice: 0.25
+#label_celltypes:
+#  - labeller: "celltypist"
+#    model: "Immune_All_Low"
+#    hi_res_cl: "RNA_snn_res.2"
+#  - labeller: "celltypist"
+#    model: "Mouse_Whole_Brain"
+#    hi_res_cl: "RNA_snn_res.2"
+#  - labeller: "celltypist"
+#    model: "Adult_Mouse_Gut"
+#    hi_res_cl: "RNA_snn_res.2"
+#zoom:
+#  - zoom_config-flex_project.yaml
+#resources:
+#  gb_run_mapping_flex: 16
+#  gb_run_decontx: 16
+#  gb_get_barcode_qc_metrics: 16
+#  gb_run_qc_one_run: 16
+#  gb_make_one_pb_cells: 16
+#  gb_make_one_pb_empty: 16
+```
+
+</details>
+
